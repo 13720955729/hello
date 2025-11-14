@@ -1,2 +1,3 @@
-# hello
-My first repository on GitHub
+# 你好
+我的第一个 GitHub 仓库
+I love :coffee:, :pizza:, and :dancer:.
